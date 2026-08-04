@@ -2,7 +2,7 @@
 
 A College Student from ULBI (GRADUATED 🎉🎉). I have skill on Web Programming, i am also good in software programming.
 
-Check out my Alternate account, for mostly gamedev and other projects that used C# :
+Check out my Alternate account, for mostly gamedev and other projects that uses software language programming :
 [mipremix-tch](github.com/mipremix-tch)
 
 <p align="left">
