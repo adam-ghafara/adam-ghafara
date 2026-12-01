@@ -5,9 +5,7 @@ A College Student from ULBI (GRADUATED 🎉🎉). I have skill on Web Programmin
 Check out my Alternate account, for mostly gamedev and other projects that uses software language programming :
 [mipremix-tch](github.com/mipremix-tch)
 
-<p align="left">
-<a href="https://github.com/adam-ghafara">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=adam-ghafara&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=adam-ghafara&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=adam-ghafara&rank_icon=github&custom_title=ADAM%20GHAFARA%27s%20STATS&show_icons=true&include_all_commits=true&theme=omni)](https://github-stats-extended.vercel.app/api?username=adam-ghafara&rank_icon=github&custom_title=ADAM%20GHAFARA%27s%20STATS&show_icons=true&include_all_commits=true&theme=omni)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=adam-ghafara&layout=donut-vertical&langs_count=5&theme=omni)](https://github-stats-extended.vercel.app/api/top-langs?username=adam-ghafara&layout=donut-vertical&langs_count=5&theme=omni)
+
